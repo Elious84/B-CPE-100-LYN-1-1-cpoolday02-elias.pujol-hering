@@ -1,1 +1,2 @@
-sed "s/:/\n/g" | grep "theo1\|steven1\|arnaud1\|pierre-jean" | sed "s/theo1/wile e.coyote/steven1/daffy duck/g" | sed "s/arnaud1/porxy pig/g" |  sed -e "s/pierre-jean/marvin le martian/g" 
+#!/bin/bash
+sed "s/Theo1/Wile E.Coyote/g" | sed "s/Steven1/Daffy Duck/g" | sed "s/Arnaud1/Porxy Pig/g"  | sed "s/Pierre-Jean/Marvin le Martian/g" | grep -E "Wile E.Coyote|Daffy Duck|Porxy Pig|Marvin le Martian"
